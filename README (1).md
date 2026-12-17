@@ -4,9 +4,6 @@ An interactive Power BI dashboard that analyses quick-commerce inventory data to
 
 > Independent portfolio project. Not affiliated with or endorsed by Zepto. Data is [describe source: e.g. a public Kaggle dataset].
 
-## Preview
-![Dashboard overview](screenshots/dashboard_overview.png)
-
 ## Business questions answered
 - Which categories and products are out of stock most often?
 - Do heavier discounts reduce stock-outs? (discount % vs out-of-stock % scatter chart)
@@ -21,9 +18,9 @@ An interactive Power BI dashboard that analyses quick-commerce inventory data to
 
 ## Key insights
 <!-- Replace with your real findings, for example: -->
-- [Insight 1: e.g. Category X has the highest out-of-stock rate at N%]
-- [Insight 2: e.g. Discount level did / did not relate to stock-outs]
-- [Insight 3: recommendation]
+- [Insight 1: e.g. Cooking essentials has the highest out-of-stock rate at 64%]
+- [Insight 2: e.g. Chocolate Discount level did / did not relate to stock-outs]
+- [Insight 3: Increase the cooking essentials items and reduce the instock categories]
 
 ## Tools used
 Power BI Desktop, DAX, Power Query
@@ -40,7 +37,6 @@ Out of Stock % = DIVIDE([Out of Stock Products], COUNTROWS(Products))
 | File / folder | Description |
 |---|---|
 | `Zepto_Inventory_Dashboard.pbix` | Power BI report file |
-| `data/` | Dataset used (or a link to the source) |
 | `screenshots/` | Dashboard images |
 | `README.md` | This file |
 
@@ -50,4 +46,4 @@ Out of Stock % = DIVIDE([Out of Stock Products], COUNTROWS(Products))
 3. If asked, point the data source to the file in `data/`.
 
 ## Author
-[Your name] · [LinkedIn link]
+[Harshith P] 
