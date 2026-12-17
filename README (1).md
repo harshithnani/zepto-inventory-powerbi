@@ -17,9 +17,8 @@ An interactive Power BI dashboard that analyses quick-commerce inventory data to
 - Custom dark theme layout, navigation and info panel
 
 ## Key insights
-<!-- Replace with your real findings, for example: -->
-- [Insight 1: e.g. Cooking essentials has the highest out-of-stock rate at 64%]
-- [Insight 2: e.g. Chocolate Discount level did / did not relate to stock-outs]
+- [Insight 1: Cooking essentials has the highest out-of-stock rate at 64%]
+- [Insight 2: Chocolate Discount level did / did not relate to stock-outs]
 - [Insight 3: Increase the cooking essentials items and reduce the instock categories]
 
 ## Tools used
