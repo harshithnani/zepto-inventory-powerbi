@@ -1,0 +1,11 @@
+# Power BI temp / cache files
+*.pbix.tmp
+*.pbi_tmp
+.pbi/
+*.pbids
+# OS files
+.DS_Store
+Thumbs.db
+# Secrets
+.env
+*.pem
